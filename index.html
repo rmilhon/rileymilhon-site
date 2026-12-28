@@ -13,14 +13,19 @@
 <meta property="og:image" content="https://rileymilhon.com/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="img/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/riley-milhon.jpg" as="image">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Archivo;src:url(img/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light;--green:#00843d;--ink:#1c1c1c;--pale:#edf3ef;--white:#fff}
+@font-face{font-family:FitBody;src:local("Arial"),local("Liberation Sans");size-adjust:97.7%}
+@font-face{font-family:FitBody;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");font-weight:600 900;size-adjust:93%}
+@font-face{font-family:FitHead;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold");font-weight:700 900;size-adjust:119.5%}
+:root{color-scheme:light;--green:#00843d;--head:Archivo,FitHead,Arial,sans-serif;--ink:#1c1c1c;--pale:#edf3ef;--white:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:118%;line-height:1.08;margin:0;text-wrap:balance}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Archivo,FitBody,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-stretch:118%;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(33px,4.1vw,52px);font-weight:800;letter-spacing:-.02em}
 h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;letter-spacing:-.015em}
 h3{font-size:21px;font-weight:700}
@@ -29,7 +34,7 @@ a{color:inherit;text-underline-offset:4px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .band{padding:clamp(52px,7vw,96px) max(5vw,20px)}
 .in{max-width:1180px;margin:auto}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;background:var(--ink);color:#fff;border:0;border-radius:4px;font:700 17px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 24px;background:var(--ink);color:#fff;border:0;border-radius:6px;font:700 17px Archivo,FitBody,Arial,sans-serif;text-decoration:none;cursor:pointer}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -40,47 +45,48 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .hero .pic{background:url(img/riley-milhon.jpg) 50% 18%/cover;min-height:420px}
 .hero .txt{display:flex;flex-direction:column;padding:26px max(5vw,20px) clamp(36px,5vw,64px) clamp(24px,4.5vw,68px)}
 nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;font-weight:600;font-size:16px}
-nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
-.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-stretch:118%;font-size:19px;margin-right:auto}
+nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline}
+.brand{font-family:var(--head);display:flex;gap:10px;align-items:center;font-weight:800;font-stretch:118%;font-size:18px;margin-right:auto}
 .brand svg{width:74px;height:40px}.hero .btn{background:var(--green)}.hero a:focus-visible{outline-color:#fff}
 .say{margin-block:auto;padding-top:36px;display:grid;gap:22px;justify-items:start}
-.say p{font-size:19px;max-width:44ch}
-@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.hero .pic{min-height:0;aspect-ratio:1/1;background-position:50% 12%}.hero .txt{padding:14px 20px 44px}.say{padding-top:22px}.brand{flex-basis:100%}}
+.say p{font-size:18px;max-width:44ch}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.hero .pic{min-height:0;aspect-ratio:5/4;background-position:50% 8%}.hero .txt{padding:14px 20px 44px}.say{padding-top:22px}.brand{flex-basis:100%}}
 </style>
 <header class="hero">
   <div class="pic" role="img" aria-label="Riley Milhon, smiling with arms crossed"></div>
   <div class="txt">
     <nav aria-label="Main">
       <a class="brand" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 103 56" width="74" height="40.2" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M0 0H29L39 9.500V22.500L32 31 45 56H29L19 33.500H14.500V56H0zM14.500 12V22H23L25.500 19.700V14.300L23 12z"/><g transform="translate(43 0)"><path fill="#fff" fill-rule="evenodd" d="M0 0H14.5L30.0 15 45.5 0H60V56H45.5V19.77L30.0 34.77 14.5 19.77V56H6.2L0 44z"/><path fill="#00843d" fill-rule="evenodd" d="M18.9 56V30.16L30.0 40.90 41.1 30.16V56z"/></g></svg>Riley Milhon</a>
-      <a href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
     </nav>
     <div class="say" id="top">
       <h1>Find out what your social media is doing for your business</h1>
-      <p>I review your accounts, show you what's working, and give you a clear plan for the next 30 days. Based in Lincoln, Nebraska, for local businesses.</p>
-      <a class="btn" href="mailto:riley@milhon.com?subject=15-minute%20call">Book a free 15-minute call</a>
+      <p>I review your accounts and give you a plan for the next 30 days. I work with local businesses in Lincoln, Nebraska.</p>
+      <a class="btn" href="mailto:riley@milhon.com?subject=15-minute%20call">Email me for a free call</a>
     </div>
   </div>
 </header>
 
 <style>
 .serv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,84px);align-items:start}
-.list{display:grid;gap:26px;margin-top:32px}.list p{margin-top:6px}
+.list{display:grid;gap:26px;margin-top:32px}.list p{margin-top:6px}.note{margin-top:32px;font-weight:600}
 .rep{background:var(--pale);padding:clamp(22px,3vw,38px);border-radius:6px}
-.rep small{display:block;font-size:14px;margin-bottom:18px}
+.rep small{display:block;font-size:16px;margin-bottom:18px}
 .row{display:grid;grid-template-columns:86px minmax(0,1fr) 36px;gap:12px;align-items:center;margin-top:12px;font-size:16px}
 .row i{display:block;height:24px;background:var(--ink)}.row:nth-of-type(-n+2) i{background:var(--green)}.row b{text-align:right}
-.rep h4{font-size:17px;margin:28px 0 8px}.rep ol{margin:0;padding-left:20px}.rep li{margin-top:6px}
+.rep h4{font-size:18px;margin:28px 0 8px}.rep ol{margin:0;padding-left:20px}.rep li{margin-top:6px}
 @media(max-width:760px){.serv{grid-template-columns:1fr}}
 </style>
+<main>
 <section class="band" id="services"><div class="in serv">
   <div>
-    <h2>A plan you can follow, and numbers you can understand</h2>
+    <h2>What you get</h2>
     <div class="list">
-      <div><h3>Social media audit</h3><p>I check your profiles, posts, links and reviews, compare you with similar local businesses, and tell you what to fix first.</p></div>
-      <div><h3>30-day plan</h3><p>You get clear priorities, post ideas, and a simple way to track where new customers come from. We check in halfway through and review it at the end.</p></div>
-      <div><h3>Monthly report</h3><p>If you want to keep going, I send a short report each month with the next plan, then we talk it through on a 30-minute call.</p></div>
-      <div><h3>You stay in control</h3><p>You film, write and post. I never need your passwords, and I don't run your accounts.</p></div>
+      <div><h3>Audit</h3><p>A review of your profiles, posts, links and reviews, compared with similar local businesses.</p></div>
+      <div><h3>30-day plan</h3><p>What to fix first, post ideas, and a way to track where new customers come from.</p></div>
+      <div><h3>Monthly report</h3><p>Optional. Your results, the next plan, and a 30-minute call.</p></div>
     </div>
+    <p class="note">You film, write and post. I never need your passwords.</p>
   </div>
   <div class="rep">
     <small>Example only</small>
@@ -97,63 +103,57 @@ nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
 </div></section>
 
 <style>
-.work{background:var(--green);color:#fff}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:36px 0}
-.nums b{display:block;font-size:clamp(44px,8vw,104px);line-height:1;font-stretch:118%;font-weight:800;letter-spacing:-.04em}
-.nums span{display:block;margin-top:8px;font-size:18px}
-.work .foot{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center}
-.work .btn{background:#fff;color:var(--ink)}.work a:focus-visible{outline-color:#fff}
-.work .foot p{flex:1 1 300px;font-size:16px}
+.work{display:block;background:var(--green);color:#fff;text-decoration:none}.work .in{display:block}
+.work:hover{background:#00752f}.work:hover strong{text-decoration:underline}.work:focus-visible{outline-color:#fff;outline-offset:-8px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:36px 0;font-size:18px}
+.nums b{display:block;font-family:var(--head);font-size:clamp(44px,8vw,104px);line-height:1;font-stretch:118%;font-weight:800;letter-spacing:-.04em;margin-bottom:8px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;font-size:16px}.foot strong{display:inline-flex;gap:8px;align-items:center;font-size:18px;text-underline-offset:4px}
 @media(max-width:600px){.nums{grid-template-columns:1fr;gap:22px}.nums b{font-size:64px}}
 </style>
-<section class="band work" id="work"><div class="in">
-  <h2>Work I'm credited on</h2>
-  <div class="nums">
-    <div><b>7.4M</b><span>views</span></div>
-    <div><b>1.8M</b><span>likes</span></div>
-    <div><b>170</b><span>credited posts</span></div>
-  </div>
-  <div class="foot"><a class="btn" href="https://gondola.cc/RileyMilhon">See the posts on Gondola</a><p>Totals from my Gondola profile on December 28, 2026. Gondola credits the people behind social posts, so many of these were team efforts.</p></div>
-</div></section>
+<section><a class="band work" id="work" href="https://gondola.cc/RileyMilhon"><span class="in">
+  <h2>Posts I've worked on</h2>
+  <span class="nums">
+    <span><b>7.4M</b>views</span>
+    <span><b>1.8M</b>likes</span>
+    <span><b>170</b>posts</span>
+  </span>
+  <span class="foot"><strong>See them on Gondola <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h15M13 5.500 19.500 12 13 18.500" fill="none" stroke="currentColor" stroke-width="2.600"/></svg></strong><span>Many were team efforts. Totals as of December 28, 2026.</span></span>
+</span></a></section>
 
 <style>
 .job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(22px,4vw,56px);padding-block:34px;border-top:2px solid var(--ink);align-items:center}
 .job:first-of-type{margin-top:36px}
-.job img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.job .when{font-weight:600;color:var(--green);margin-bottom:8px}
-.job h3{font-size:clamp(23px,2.6vw,31px)}.job .role{font-weight:600;font-size:18px;margin:6px 0 14px}
-.job ul{margin:16px 0 0;padding-left:20px;max-width:62ch}.job li{margin-top:6px}
+.job img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.job .when{margin-bottom:8px}
+.job .role{font-weight:600;font-size:18px;margin:6px 0 14px}
 .edu{border-top:2px solid var(--ink);padding-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(22px,4vw,56px)}
 .edu p{margin-top:8px}
 @media(max-width:600px){.job,.edu{grid-template-columns:1fr}.job img{aspect-ratio:1/1;object-position:50% 20%}}
 </style>
 <section class="band" id="experience"><div class="in">
-  <h2>From the World Series to Lincoln</h2>
-  <article class="job"><img src="img/draftkings.jpg" alt="Riley smiling in a red polo at a golf event" loading="lazy">
-    <div><p class="when">February 2024 to present</p><h3>DraftKings</h3><p class="role">Senior Social Marketing Associate</p><p>Help manage the day-to-day social media programming for DraftKings' brand verticals. Work in live coverage moments, covering sports' biggest stories. I've covered a multitude of events such as the Super Bowl, NBA Finals, Stanley Cup Final, World Series, Olympics, and a variety of collegiate national championships. Our team's contributions have driven billions of impressions and hundreds of millions of engagements annually.</p></div></article>
-  <article class="job"><img src="img/nebraska.jpg" alt="Riley in a red Nebraska polo" loading="lazy">
-    <div><p class="when">January 2023 to February 2024</p><h3>Nebraska Athletics</h3><p class="role">Assistant Director, Creative and Emerging Media</p><p>Managed the day-to-day social media programming for a variety of Nebraska Athletics' varsity sports, primarily Nebraska Baseball. Returned to the Huskers after a four-year undergrad internship and two years with the Houston Astros. Additionally, I helped develop interns and produced social media content for a majority of Nebraska's biggest sports.</p></div></article>
-  <article class="job"><img src="img/world-series-trophy.jpg" alt="Riley holding the World Series trophy in 2022" loading="lazy">
-    <div><p class="when">March 2021 to January 2023</p><h3>Houston Astros</h3><p class="role">Social Media Coordinator</p><p>Managed the day-to-day social media programming of the Houston Astros accounts, including the 2022 World Series season. Primary publisher and voice of the channels for the 2021 and 2022 seasons.</p></div></article>
+  <h2>Experience</h2>
+  <article class="job"><img src="img/draftkings.jpg" width="760" height="950" alt="Riley smiling in a red polo at a golf event" loading="lazy">
+    <div><p class="when">February 2024 to present</p><h3>DraftKings</h3><p class="role">Senior Social Marketing Associate</p><p>I help run day-to-day social media for DraftKings' brand verticals and cover sports' biggest events live, including the Super Bowl, NBA Finals, Stanley Cup Final, World Series, Olympics and college national championships. Our team's work drives billions of impressions and hundreds of millions of engagements a year.</p></div></article>
+  <article class="job"><img src="img/nebraska.jpg" width="1100" height="1481" alt="Riley in a red Nebraska polo" loading="lazy">
+    <div><p class="when">January 2023 to February 2024</p><h3>Nebraska Athletics</h3><p class="role">Assistant Director, Creative and Emerging Media</p><p>I ran day-to-day social media for a variety of varsity sports, primarily baseball, and helped develop interns. I also interned here for four years in college.</p></div></article>
+  <article class="job"><img src="img/world-series-trophy.jpg" width="1100" height="1481" alt="Riley holding the World Series trophy in 2022" loading="lazy">
+    <div><p class="when">March 2021 to January 2023</p><h3>Houston Astros</h3><p class="role">Social Media Coordinator</p><p>I was the primary publisher and voice of the team's accounts for the 2021 season and the 2022 World Series season.</p></div></article>
   <div class="edu"><div><h3>University of Nebraska-Lincoln</h3><p>Bachelor of Science in Business Administration, 2017 to 2020</p></div><div><h3>Tools</h3><p>X Pro, Meta Business Suite, Sprout, Adobe Creative Cloud, Microsoft 365</p></div></div>
 </div></section>
 
 <style>
-.end{background:var(--green);color:#fff}.end a:focus-visible,.end button:focus-visible{outline-color:#fff}
+.end{background:var(--green);color:#fff}.end a:focus-visible{outline-color:#fff}
 .end .in{display:grid;gap:20px;justify-items:start}
-.mail{font-size:clamp(25px,5vw,58px);font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.1}
-footer{background:var(--ink);color:#fff;padding:26px max(5vw,20px);font-size:15px}
-footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.mail{padding-block:10px;font-size:clamp(25px,5vw,58px);font-weight:800;font-stretch:112%;letter-spacing:-.02em;line-height:1.1}
+footer{background:var(--ink);color:#fff;padding:26px max(5vw,20px);font-size:16px}
+footer a{display:inline-block;padding:10px 0}footer .in{align-items:center;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 </style>
 <section class="band end" id="contact"><div class="in">
   <h2>Want me to look at your accounts?</h2>
-  <p>Send me your business name. We'll set up a free 15-minute call, and I'll show you what a report looks like.</p>
+  <p>Email me your business name and I'll set up a free 15-minute call.</p>
   <a class="mail" href="mailto:riley@milhon.com?subject=15-minute%20call">riley@milhon.com</a>
-  <button class="btn" id="copy" type="button">Copy email address</button>
 </div></section>
+</main>
 <footer><div class="in"><span>Riley Milhon, Lincoln, Nebraska. <a href="https://www.linkedin.com/in/riley-milhon">LinkedIn</a></span><span>An independent business, not affiliated with or endorsed by any employer or team shown here.</span></div></footer>
-<script>
-{const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('riley@milhon.com');b.textContent='Copied'}catch{b.textContent='Select the address above to copy it'}})}
-</script>
 </body>
 </html>
